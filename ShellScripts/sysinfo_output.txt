@@ -1,0 +1,9 @@
+cse103
+ubuntu
+Thu Dec  3 20:48:11 IST 2026
+               total        used        free      shared  buff/cache   available
+Mem:           1.9Gi       274Mi       295Mi       1.2Mi       1.4Gi       1.6Gi
+Swap:             0B          0B          0B
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1       8.7G  2.5G  6.2G  29% /
+ 20:48:11 up 1 day, 22:49,  4 users,  load average: 0.00, 0.00, 0.00
